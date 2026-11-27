@@ -1,0 +1,10 @@
+# 忽略百度百科保存下来的附随文件夹
+*_files/
+
+# 忽略 Python 运行产生的缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 忽略压缩包和下载的原始数据（如果你不想传数据的话）
+*.zip
